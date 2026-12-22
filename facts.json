@@ -32,7 +32,7 @@
     "price_usd": "$165",
     "price_note": "Microsoft's exam FAQ: Associate and Expert exams typically cost US$165, priced by country or region",
     "questions": "not published",
-    "duration_minutes": "120",
+    "duration_minutes": "100",
     "passing_score": "700 on a 1000-point scale (not a percentage)",
     "validity": "One year",
     "renewal": "Free unproctored online assessment on Microsoft Learn",
@@ -46,6 +46,11 @@
         "covers": "price",
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
         "verified": "2026-11-24"
+      },
+      {
+        "covers": "exam duration",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+        "verified": "2026-12-22"
       }
     ],
     "verified": "2026-10-02"

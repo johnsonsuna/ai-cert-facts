@@ -7,7 +7,7 @@ repeating a number that circulates online.
 | Exam | Vendor | Level | Price | Questions | Minutes | Passing score | Valid for | Source (checked) |
 |---|---|---|---|---|---|---|---|---|
 | **NCP-AAI** NVIDIA-Certified Professional: Agentic AI | NVIDIA | Professional | $200 | 60–70 | 120 | not published | Two years from issuance | [vendor page](https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/) (2026-11-24), retakes: [certification FAQ](https://www.nvidia.com/en-us/learn/certification/) (2026-11-24) |
-| **AI-103** Microsoft Certified: Azure AI Apps and Agents Developer Associate | Microsoft | Associate | $165 typical for Associate and Expert exams, priced by region ([exam FAQ](https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions), 2026-11-24) | not published | 120 | 700 on a 1000-point scale (not a percentage) | One year | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/) (2026-10-02) |
+| **AI-103** Microsoft Certified: Azure AI Apps and Agents Developer Associate | Microsoft | Associate | $165 typical for Associate and Expert exams, priced by region ([exam FAQ](https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions), 2026-11-24) | not published | 100 | 700 on a 1000-point scale (not a percentage) | One year | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/) (2026-10-02), minutes: [certification page](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (2026-12-22) |
 | **CY0-001** CompTIA SecAI+ | CompTIA | Intermediate | not published | Maximum of 60 | 60 | 600 on a 100–900 scale (not a percentage) | not published | [vendor page](https://www.comptia.org/en/certifications/secai/) (2026-11-12) |
 | **AI-901** Microsoft Certified: Azure AI Fundamentals | Microsoft | Fundamentals | not published | not published | not published | 700 on a 1000-point scale (not a percentage) | Does not expire | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/) (2026-10-04) |
 | **GH-600** GitHub Certified: Agentic AI Developer | GitHub | Intermediate | not published | not published | 120 | 700 on a 1000-point scale (not a percentage) | Two years (GitHub-wide policy) | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/), validity: [GitHub policy page](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/) (2026-11-12), Microsoft Learn access: [exam experience page](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience) (2026-11-24) |
@@ -16,8 +16,8 @@ repeating a number that circulates online.
 ## Why this exists
 
 Prep sites repeat each other, and wrong figures spread: NCP-AAI's pass mark is quoted as
-"720/1000" and "70%" (NVIDIA publishes neither), AI-103's duration as 100 minutes (it is
-120; 100 was AI-102). Every row here links the vendor pages it came from.
+"720/1000" and "70%" (NVIDIA publishes neither). Every row here links the vendor pages it
+came from.
 
 ## How it stays current
 
@@ -34,7 +34,7 @@ Corrections are welcome: open an issue with the vendor URL that shows the right 
   price is when it is not the exam page's own figure.
 - Maintained by [Examifyr](https://www.examifyr.com), free readiness tests for these exams.
 
-## Status (as of 2026-11-25)
+## Status (as of 2026-12-22)
 
 - 6 exams. Published 2026-10-17.
 - Every figure re-checked against the live examifyr.com data the day it was published;
@@ -50,5 +50,9 @@ Corrections are welcome: open an issue with the vendor URL that shows the right 
   V8 launch date are on CompTIA's V8 page, and the SY0-701 code is on its V7 page.
   AI-103's price wording now matches Microsoft's exam FAQ as examifyr cites it: Associate
   and Expert exams typically cost US$165.
+- 2026-12-22: corrected AI-103 from 120 to 100 minutes, and removed the note that called the
+  100-minute figure AI-102's. Microsoft's certification page gives 100 minutes to complete the
+  assessment; its [exam duration page](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience)
+  lists 120 minutes as seat time for associate exams without labs.
 
 License: CC BY 4.0. Cite the vendor page, not this repo, for anything official.
