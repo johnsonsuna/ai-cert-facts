@@ -8,9 +8,9 @@ repeating a number that circulates online.
 |---|---|---|---|---|---|---|---|---|
 | **NCP-AAI** NVIDIA-Certified Professional: Agentic AI | NVIDIA | Professional | $200 | 60–70 | 120 | not published | Two years from issuance | [vendor page](https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/) (2026-11-24), retakes: [certification FAQ](https://www.nvidia.com/en-us/learn/certification/) (2026-11-24) |
 | **AI-103** Microsoft Certified: Azure AI Apps and Agents Developer Associate | Microsoft | Associate | $165 typical for Associate and Expert exams, priced by region ([exam FAQ](https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions), 2026-11-24) | not published | 100 | 700 on a 1000-point scale (not a percentage) | One year | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/) (2026-10-02), minutes: [certification page](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (2026-12-22) |
-| **CY0-001** CompTIA SecAI+ | CompTIA | Intermediate | not published | Maximum of 60 | 60 | 600 on a 100–900 scale (not a percentage) | not published | [vendor page](https://www.comptia.org/en/certifications/secai/) (2026-11-12) |
+| **CY0-001** CompTIA SecAI+ | CompTIA | Intermediate | not published | Maximum of 60 | 60 | 600 on a 100–900 scale (not a percentage) | not published | [vendor page](https://www.comptia.org/en/certifications/secai/) (2026-12-25) |
 | **AI-901** Microsoft Certified: Azure AI Fundamentals | Microsoft | Fundamentals | not published | not published | not published | 700 on a 1000-point scale (not a percentage) | Does not expire | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/) (2026-10-04) |
-| **GH-600** GitHub Certified: Agentic AI Developer | GitHub | Intermediate | not published | not published | 120 | 700 on a 1000-point scale (not a percentage) | Two years (GitHub-wide policy) | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/), validity: [GitHub policy page](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/) (2026-11-12), Microsoft Learn access: [exam experience page](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience) (2026-11-24) |
+| **GH-600** GitHub Certified: Agentic AI Developer | GitHub | Intermediate | not published | not published | 120 | 700 on a 1000-point scale (not a percentage) | One year (GitHub-wide policy) | [vendor page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/), validity: [Microsoft Skills Hub blog, 17 December 2026](https://techcommunity.microsoft.com/blog/skills-hub-blog/microsoft-credentials-roundup-december-2026/4564535) (2026-12-25), Microsoft Learn access: [exam experience page](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience) (2026-11-24) |
 | **SY0-801** CompTIA Security+ (V8) | CompTIA | Intermediate | not published | Maximum of 90 | 90 | 750 on a 100–900 scale (not a percentage) | not published | [vendor page](https://www.comptia.org/en-us/certifications/security/v8/) (2026-11-24), recommended version and V7 retirement: [Security+ page](https://www.comptia.org/en-us/certifications/security/) (2026-11-24), recommended experience and V8 launch date: [V8 page](https://www.comptia.org/en-us/certifications/security/v8/) (2026-11-25), SY0-701 code and retirement: [V7 page](https://www.comptia.org/en-us/certifications/security/v7/) (2026-11-25) |
 
 ## Why this exists
@@ -29,12 +29,13 @@ page is checked again before this table changes.
 Corrections are welcome: open an issue with the vendor URL that shows the right figure.
 
 - `facts.json`: the same data, machine-readable. `policy_source` is set when a figure (so far
-  only GH-600's validity) comes from a vendor-wide policy page rather than the exam's own page.
+  only GH-600's validity) comes from a vendor-wide policy published on another vendor page
+  rather than the exam's own page.
   `other_sources` lists any further vendor page a row draws on, and `price_note` says what a
   price is when it is not the exam page's own figure.
 - Maintained by [Examifyr](https://www.examifyr.com), free readiness tests for these exams.
 
-## Status (as of 2026-12-22)
+## Status (as of 2026-12-25)
 
 - 6 exams. Published 2026-10-17.
 - Every figure re-checked against the live examifyr.com data the day it was published;
@@ -54,5 +55,8 @@ Corrections are welcome: open an issue with the vendor URL that shows the right 
   100-minute figure AI-102's. Microsoft's certification page gives 100 minutes to complete the
   assessment; its [exam duration page](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience)
   lists 120 minutes as seat time for associate exams without labs.
+- 2026-12-25: GH-600's validity changed from two years to one, with renewal by assessment on
+  Microsoft Learn, following Microsoft's Skills Hub blog of 17 December 2026. The SecAI+ row
+  was re-read on CompTIA's page.
 
 License: CC BY 4.0. Cite the vendor page, not this repo, for anything official.

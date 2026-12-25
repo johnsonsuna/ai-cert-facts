@@ -71,7 +71,7 @@
     "status": "Launched 2026-02-17. Retirement estimated three years after launch.",
     "source": "https://www.comptia.org/en/certifications/secai/",
     "policy_source": null,
-    "verified": "2026-11-12"
+    "verified": "2026-12-25"
   },
   {
     "exam": "AI-901",
@@ -100,13 +100,13 @@
     "questions": "not published",
     "duration_minutes": "120",
     "passing_score": "700 on a 1000-point scale (not a percentage)",
-    "validity": "Two years (GitHub-wide policy)",
-    "renewal": "Moving to Microsoft's renewal process",
+    "validity": "One year (GitHub-wide policy)",
+    "renewal": "Renewal assessment on Microsoft Learn",
     "domains": "6",
     "prerequisites": "SDLC and GitHub workflow experience, plus coding agents, MCP servers and agent customisation",
     "status": "Study guide dated 2026-05-04. Microsoft says Microsoft Learn access is not available on GitHub exams.",
     "source": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/",
-    "policy_source": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+    "policy_source": "https://techcommunity.microsoft.com/blog/skills-hub-blog/microsoft-credentials-roundup-december-2026/4564535",
     "other_sources": [
       {
         "covers": "Microsoft Learn access during the exam",
@@ -114,7 +114,7 @@
         "verified": "2026-11-24"
       }
     ],
-    "verified": "2026-11-12"
+    "verified": "2026-12-25"
   },
   {
     "exam": "SY0-801",
