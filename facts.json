@@ -32,7 +32,7 @@
     "price_usd": "$165",
     "price_note": "Microsoft's exam FAQ: Associate and Expert exams typically cost US$165, priced by country or region",
     "questions": "not published",
-    "duration_minutes": "120",
+    "duration_minutes": "100",
     "passing_score": "700 on a 1000-point scale (not a percentage)",
     "validity": "One year",
     "renewal": "Free unproctored online assessment on Microsoft Learn",
@@ -46,6 +46,11 @@
         "covers": "price",
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
         "verified": "2026-11-24"
+      },
+      {
+        "covers": "exam duration",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+        "verified": "2026-12-22"
       }
     ],
     "verified": "2026-10-02"
@@ -66,7 +71,7 @@
     "status": "Launched 2026-02-17. Retirement estimated three years after launch.",
     "source": "https://www.comptia.org/en/certifications/secai/",
     "policy_source": null,
-    "verified": "2026-11-12"
+    "verified": "2026-12-25"
   },
   {
     "exam": "AI-901",
@@ -95,13 +100,13 @@
     "questions": "not published",
     "duration_minutes": "120",
     "passing_score": "700 on a 1000-point scale (not a percentage)",
-    "validity": "Two years (GitHub-wide policy)",
-    "renewal": "Moving to Microsoft's renewal process",
+    "validity": "One year (GitHub-wide policy for certifications other than GitHub Foundations)",
+    "renewal": "Renewal assessment on Microsoft Learn",
     "domains": "6",
     "prerequisites": "SDLC and GitHub workflow experience, plus coding agents, MCP servers and agent customisation",
     "status": "Study guide dated 2026-05-04. Microsoft says Microsoft Learn access is not available on GitHub exams.",
     "source": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/",
-    "policy_source": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+    "policy_source": "https://techcommunity.microsoft.com/blog/skills-hub-blog/microsoft-credentials-roundup-december-2026/4564535",
     "other_sources": [
       {
         "covers": "Microsoft Learn access during the exam",
@@ -109,7 +114,7 @@
         "verified": "2026-11-24"
       }
     ],
-    "verified": "2026-11-12"
+    "verified": "2026-12-25"
   },
   {
     "exam": "SY0-801",
