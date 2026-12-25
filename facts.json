@@ -100,7 +100,7 @@
     "questions": "not published",
     "duration_minutes": "120",
     "passing_score": "700 on a 1000-point scale (not a percentage)",
-    "validity": "One year (GitHub-wide policy)",
+    "validity": "One year (GitHub-wide policy for certifications other than GitHub Foundations)",
     "renewal": "Renewal assessment on Microsoft Learn",
     "domains": "6",
     "prerequisites": "SDLC and GitHub workflow experience, plus coding agents, MCP servers and agent customisation",
